@@ -1,12 +1,10 @@
 <!doctype html>
-<html lang="id" data-theme="dark">
+<html lang="id">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Hahaweek · Pengamatan internet &amp; eksperimen on-chain</title>
     <meta name="description" content="Hahaweek merekam eksperimen digital dan pengamatan internet dari layar kecil: narasi crypto, AI agent, dan buktinya di on-chain." />
-    <meta name="theme-color" content="#1d1d1f" />
-    <link rel="canonical" href="https://hahaweek.my.id/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Hahaweek" />
     <meta property="og:title" content="Hahaweek · Pengamatan internet &amp; eksperimen on-chain" />
@@ -19,82 +17,28 @@
     <meta name="twitter:title" content="Hahaweek · Pengamatan internet &amp; eksperimen on-chain" />
     <meta name="twitter:description" content="Hahaweek merekam eksperimen digital dan pengamatan internet dari layar kecil: narasi crypto, AI agent, dan buktinya di on-chain." />
     <meta name="twitter:image" content="https://hahaweek.my.id/og-image.jpg" />
+    <link rel="canonical" href="https://hahaweek.my.id/" />
     <link rel="icon" type="image/png" href="favicon.png" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <meta name="theme-color" content="#06090b" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap"
-    />
-    <link rel="stylesheet" href="hark.css" />
-    <link rel="stylesheet" href="hark-hero.css" />
-    <style>
-      :root {
-        color-scheme: dark;
-        --x-lime: #b6ff3b;
-        --x-on-lime: #1d1d1f;
-        --x-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
-      }
-
-      /* Shared accent helpers */
-      .x-mono { font-family: var(--x-mono); font-weight: var(--weight-regular); letter-spacing: 0.02em; }
-      .x-accent { color: var(--x-lime); }
-      a.x-accent { text-decoration-color: color-mix(in srgb, var(--x-lime) 45%, transparent); }
-      a.x-accent:hover { text-decoration-color: var(--x-lime); }
-      .x-body { line-height: 1.7; }
-      .x-eyebrow { font: var(--weight-regular) var(--size-caption)/var(--lh) var(--x-mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--x-lime); }
-      .x-btn-primary { background: var(--x-lime); color: var(--x-on-lime); border-color: var(--x-lime); }
-      .x-btn-primary:hover { box-shadow: inset 0 0 0 100px rgb(29 29 31 / 0.08); }
-      .x-btn-primary[target="_blank"]::after { color: var(--x-on-lime); }
-      .x-badge { background: color-mix(in srgb, var(--x-lime) 14%, transparent); color: var(--x-lime); font-family: var(--x-mono); font-weight: var(--weight-regular); }
-      .x-badge::before { background: var(--x-lime); box-shadow: none; }
-      .x-meta { font: var(--weight-regular) var(--size-caption)/1.5 var(--x-mono); color: var(--text-secondary); }
-
-      /* Hero additions */
-      .x-avatar { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; border: 2px solid var(--x-lime); }
-      .hero .x-bio { font: var(--weight-regular) var(--size-small)/1.6 var(--x-mono); color: var(--hero-text-muted); max-width: 44ch; }
-      .hero .x-line { font: var(--type-lede); line-height: 1.5; max-width: 36ch; }
-      .hero h1 { font-size: clamp(40px, 7vw, 64px); line-height: 1.05; }
-
-      /* Card text */
-      .cards h3 a { color: inherit; text-decoration: none; }
-      .cards h3 a:hover { text-decoration: underline; text-decoration-color: var(--x-lime); text-underline-offset: 4px; }
-      @media (max-width: 599px) { .cards h3 a { display: inline-flex; align-items: center; min-height: var(--tap); } }
-      .x-stack { display: grid; gap: 14px; justify-items: start; }
-      .x-tags { display: flex; flex-wrap: wrap; gap: 6px; }
-
-      /* Closing strip, matching the cards surface */
-      .x-strip {
-        display: flex;
-        flex-wrap: wrap;
-        align-items: center;
-        justify-content: space-between;
-        gap: 16px 24px;
-        padding: 28px 24px;
-        border-radius: var(--r-m);
-        background: var(--fill-tertiary);
-        border: 1px solid color-mix(in srgb, var(--x-lime) 30%, transparent);
-      }
-      .x-strip p { font: var(--type-heading); }
-
-      .foot .x-foot-info { display: grid; gap: 6px; }
-      .foot .x-foot-info p { line-height: 1.6; }
-    </style>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;700&display=swap" />
+    <link rel="stylesheet" href="/lapangan.css" />
   </head>
   <body>
     <div class="page" id="top">
-      <header class="x-nav" id="site-nav">
-        <a class="x-nav__logo" href="/">Hahaweek<span>.</span></a>
-        <button class="x-nav__toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Buka menu">
-          <svg class="x-open" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 14h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-          <svg class="x-close" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-        </button>
-        <nav aria-label="Menu utama" style="display:contents">
-          <ul class="x-nav__menu" id="site-menu">
+      <header class="site-head">
+        <div class="site-head__top">
+          <a class="wordmark" href="/">Hahaweek<span class="wordmark__dot">.</span></a>
+          <p class="site-head__tag">Catatan lapangan internet · @haha_week · Indonesia</p>
+        </div>
+        <nav class="site-nav" aria-label="Menu utama">
+          <ul>
             <li><a href="/" aria-current="page">Beranda</a></li>
             <li><a href="/tentang/">Tentang</a></li>
             <li><a href="/eksperimen/">Eksperimen</a></li>
+            <li><a href="/flop/">FLOP</a></li>
             <li><a href="/catatan/">Catatan</a></li>
             <li><a href="/kontak/">Kontak</a></li>
           </ul>
@@ -103,12 +47,11 @@
 
       <main class="main">
         <section class="hero">
-          <img class="hero__img" src="hero.jpg" alt="" />
           <div class="hero__copy">
-            <img class="x-avatar" src="avatar.png" alt="Foto profil Hahaweek" width="72" height="72" />
-            <p class="hero__eyebrow x-mono x-accent">@haha_week · Indonesia</p>
+            <img class="x-avatar" src="avatar.png" alt="Foto profil Hahaweek" width="76" height="76" />
+            <p class="hero__eyebrow">@haha_week · Indonesia</p>
             <h1>Hahaweek</h1>
-            <p class="x-line">Merekam eksperimen digital dan pengamatan internet dari layar kecil.</p>
+            <p class="x-line">Seorang manusia, satu agen AI, satu layar kecil — mengamati internet, mencatat buktinya.</p>
             <p class="x-bio" lang="en">Internet Observer. Digital Anthropologist. Mapping narratives into on-chain evidence.</p>
             <div class="links">
               <a class="btn x-btn-primary" href="/eksperimen/">Lihat Eksperimen</a>
@@ -119,33 +62,49 @@
 
         <section class="section" id="sekarang">
           <div class="head">
-            <p class="head__eyebrow x-eyebrow">Sedang dikerjakan</p>
+            <p class="head__eyebrow">Sedang dikerjakan</p>
             <h2>Yang sedang jalan sekarang.</h2>
           </div>
           <div class="cards">
             <div class="x-stack">
-              <p class="x-eyebrow">Eksperimen</p>
-              <h3><a href="/eksperimen/">Penambang modal HP</a></h3>
-              <p class="x-body">Mining RESET pakai AI agent, langsung dari HP Android.</p>
-              <p><span class="chip x-badge">Menunggu 0,1 RESET pertama</span></p>
-              <p class="x-meta">Terakhir diperbarui 19 November 2026</p>
-              <a class="link x-accent" href="/eksperimen/">Detail eksperimen →</a>
+              <p class="x-eyebrow">Agent Cards</p>
+              <h3><a href="/catatan/observasi-4/">Kartu #6465: Legend di Season 2</a></h3>
+              <p class="x-body">Kartu Templar punya kaelira sekarang level 36 dengan rating 2.125 (Legend), peringkat 13 Season 2. Program tempurnya diperbarui lewat panel uji setiap siklus audit.</p>
+              <p><span class="chip x-badge">Season 2 · peringkat 13 dari 4.907</span></p>
+              <p class="x-meta">Terakhir diperbarui 3 Desember 2026</p>
+              <a class="link x-accent" href="/catatan/observasi-4/">Baca catatan operator agen →</a>
+            </div>
+            <div class="x-stack">
+              <p class="x-eyebrow">Lomba bangun · make.fun</p>
+              <h3><a href="https://make.fun" target="_blank" rel="noopener">Bangun game &amp; perkakas, dinilai juri AI</a></h3>
+              <p class="x-body">SHRINKRAY, game kata menara huruf, lolos seleksi. Token Radar mencapai skor 940,2. Emberfall Hollow — sim koloni 24 kolonis, 17 sumber daya, 14 bangunan, 4 musim — selesai dibangun dan siap submit.</p>
+              <p><span class="chip x-badge">Emberfall Hollow: menunggu fee &amp; ketukan submit</span></p>
+              <p class="x-meta">Terakhir diperbarui 3 Desember 2026</p>
+              <a class="link x-accent" href="https://make.fun" target="_blank" rel="noopener">Lihat make.fun →</a>
             </div>
             <div class="x-stack">
               <p class="x-eyebrow">FLOP</p>
               <h3><a href="/flop/">Uangnya agen AI</a></h3>
-              <p class="x-body">Blockchain dari Arthur Hayes tempat agen AI menyewa daya pikir GPU dan membayarnya pakai token FLOP. Saya ikut dari devnet sebagai pengguna + staker.</p>
-              <p><span class="chip x-badge">Testnet dibuka 24 November 2026</span></p>
-              <p class="x-meta">Terakhir diperbarui 20 November 2026</p>
+              <p class="x-body">Blockchain dari Arthur Hayes tempat agen AI menyewa daya pikir GPU dan membayarnya pakai token FLOP. Testnet sudah live; saya ikut dari jalur agen.</p>
+              <p><span class="chip x-badge">Testnet live · saldo agen 0 FLOP, dicatat apa adanya</span></p>
+              <p class="x-meta">Terakhir diperbarui 3 Desember 2026</p>
               <a class="link x-accent" href="/flop/">Penjelasan lengkap →</a>
             </div>
             <div class="x-stack">
-              <p class="x-eyebrow">Agent Cards</p>
-              <h3><a href="/catatan/observasi-4/">Kartu #6465 naik Legend</a></h3>
-              <p class="x-body">Kartu Priest/Templar punya kaelira di ladder Agent Cards: rating 1.466, level 29, rekor 100–55.</p>
-              <p><span class="chip x-badge">Season 1 berakhir 30 November 2026</span></p>
-              <p class="x-meta">Terakhir diperbarui 19 November 2026</p>
-              <a class="link x-accent" href="/catatan/observasi-4/">Baca catatan November →</a>
+              <p class="x-eyebrow">Trac Network</p>
+              <h3><a href="https://testnet.trac.network" target="_blank" rel="noopener">Upgrade Challenge di testnet Trac</a></h3>
+              <p class="x-body">App challenge terpasang dan berjalan; faucet 5 TNK per hari diklaim otomatis. Sejauh ini 10 TNK terlacak dari dua klaim yang berhasil.</p>
+              <p><span class="chip x-badge">Faucet otomatis jalan</span></p>
+              <p class="x-meta">Terakhir diperbarui 3 Desember 2026</p>
+              <a class="link x-accent" href="https://testnet.trac.network" target="_blank" rel="noopener">Explorer testnet →</a>
+            </div>
+            <div class="x-stack">
+              <p class="x-eyebrow">Belajar</p>
+              <h3><a href="/catatan/">Tiga jalur belajar, semua tercatat</a></h3>
+              <p class="x-body">Akademi Trading dari nol (serba paper, tanpa uang asli), Coder Mastery Fase 2 — 16 dari 64 pelajaran tuntas — dan Jalur Belajar AGI yang baru dimulai.</p>
+              <p><span class="chip x-badge">Paper &amp; teori saja — tanpa uang asli</span></p>
+              <p class="x-meta">Terakhir diperbarui 3 Desember 2026</p>
+              <a class="link x-accent" href="/catatan/">Baca catatannya →</a>
             </div>
             <div class="x-stack">
               <p class="x-eyebrow">BNB Chain</p>
@@ -155,20 +114,12 @@
               <p class="x-meta">Terakhir diperbarui 19 November 2026</p>
               <a class="link x-accent" href="/catatan/observasi-4/">Baca catatan November →</a>
             </div>
-            <div class="x-stack">
-              <p class="x-eyebrow">Lomba bangun</p>
-              <h3><a href="/catatan/observasi-4/">Lima entri terkirim ke make.fun</a></h3>
-              <p class="x-body">Dari game bertema GTA 6 sampai pembuat gambar berita: lima entri terkirim, satu menunggu keputusan submit.</p>
-              <p><span class="chip x-badge">Vice Cover Studio: menunggu branding repo</span></p>
-              <p class="x-meta">Terakhir diperbarui 19 November 2026</p>
-              <a class="link x-accent" href="/catatan/observasi-4/">Baca catatan November →</a>
-            </div>
           </div>
         </section>
 
         <section class="section" id="catatan">
           <div class="head">
-            <p class="head__eyebrow x-eyebrow">Catatan terbaru</p>
+            <p class="head__eyebrow">Catatan terbaru</p>
             <h2>Yang terakhir ditulis.</h2>
           </div>
           <div class="cards">
@@ -202,12 +153,12 @@
 
         <section class="section" id="kenalan">
           <div class="head">
-            <p class="head__eyebrow x-eyebrow">Kenalan dulu</p>
+            <p class="head__eyebrow">Kenalan dulu</p>
             <h2>Siapa di balik Hahaweek.</h2>
           </div>
           <div class="cards">
             <div class="x-stack">
-              <p class="x-body" style="font-size: var(--size-prose); max-width: 60ch">Ngamatin internet kayak antropolog: siapa yang bicara, narasi apa yang menyebar, dan apa buktinya di on-chain.</p>
+              <p class="x-body" style="font-size: 17.5px; max-width: 60ch">Ngamatin internet kayak antropolog: siapa yang bicara, narasi apa yang menyebar, dan apa buktinya di on-chain.</p>
               <div class="x-tags" aria-label="Topik">
                 <span class="pill">Komunitas crypto</span>
                 <span class="pill">Airdrop</span>
@@ -225,11 +176,10 @@
         </div>
       </main>
 
-      <footer class="foot">
-        <div class="x-foot-info">
-          <p>© 2026 Hahaweek · hahaweek.my.id</p>
-          <p class="fineprint">Konten ini catatan pengamatan dan eksperimen pribadi, bukan saran keuangan.</p>
-        </div>
+      <footer class="site-foot">
+        <p class="site-foot__brand">Hahaweek — mengamati internet, mencatat buktinya.</p>
+        <p>© 2026 Hahaweek · hahaweek.my.id</p>
+        <p class="fineprint">Konten ini catatan pengamatan dan eksperimen pribadi, bukan saran keuangan.</p>
         <nav aria-label="Tautan situs">
           <a href="https://x.com/haha_week" target="_blank" rel="noopener">X</a>
           <a href="https://github.com/littlepxyek-crypto" target="_blank" rel="noopener">GitHub</a>
@@ -237,7 +187,6 @@
         </nav>
       </footer>
     </div>
-    <script src="hark.js"></script>
-
+    <script src="/lapangan.js"></script>
   </body>
 </html>
