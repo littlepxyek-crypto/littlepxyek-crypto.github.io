@@ -21,16 +21,20 @@
     });
   }
 
-  /* Scroll reveal */
-  var targets = document.querySelectorAll(".section, .cards > div, .cards > article, .callout, .x-strip, .x-sub, .stats, .timeline li, .step");
-  if ("IntersectionObserver" in window && targets.length) {
-    targets.forEach(function (el) { el.classList.add("rv"); });
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (e.isIntersecting) { e.target.classList.add("rv-in"); io.unobserve(e.target); }
+  /* Mobile nav toggle: the button states its state */
+  var toggle = document.querySelector(".nav-toggle");
+  var nav = document.querySelector(".site-nav");
+  if (toggle && nav) {
+    toggle.addEventListener("click", function () {
+      var open = nav.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    nav.querySelectorAll("a").forEach(function (a) {
+      a.addEventListener("click", function () {
+        nav.classList.remove("open");
+        toggle.setAttribute("aria-expanded", "false");
       });
-    }, { threshold: 0.04, rootMargin: "0px 0px 10% 0px" });
-    targets.forEach(function (el) { io.observe(el); });
+    });
   }
 
   /* Copy buttons in code blocks */

@@ -1,8 +1,10 @@
 <!doctype html>
-<html lang="id">
+<html lang="id" data-type="software">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="page-type" content="software" />
+    <meta name="site-kind" content="software" />
     <title>Hahaweek · Pengamatan internet &amp; eksperimen on-chain</title>
     <meta name="description" content="Hahaweek merekam eksperimen digital dan pengamatan internet dari layar kecil: narasi crypto, AI agent, dan buktinya di on-chain." />
     <meta property="og:type" content="website" />
@@ -27,6 +29,7 @@
     <link rel="stylesheet" href="/lapangan.css" />
   </head>
   <body>
+    <a class="skip-link" href="#main">Lewati ke isi</a>
     <div class="page" id="top">
       <header class="site-head">
         <div class="site-head__top">
@@ -34,7 +37,8 @@
           <p class="site-head__tag">Catatan lapangan internet · @haha_week · Indonesia</p>
         </div>
         <nav class="site-nav" aria-label="Menu utama">
-          <ul>
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-list">Menu</button>
+          <ul id="site-nav-list">
             <li><a href="/" aria-current="page">Beranda</a></li>
             <li><a href="/tentang/">Tentang</a></li>
             <li><a href="/eksperimen/">Eksperimen</a></li>
@@ -45,8 +49,8 @@
         </nav>
       </header>
 
-      <main class="main">
-        <section class="hero">
+      <main class="main" id="main">
+        <section class="hero hero--split" data-enter>
           <div class="hero__copy">
             <img class="x-avatar" src="avatar.png" alt="Foto profil Hahaweek" width="76" height="76" />
             <p class="hero__eyebrow">@haha_week · Indonesia</p>
@@ -58,6 +62,9 @@
               <a class="btn" href="/catatan/">Baca Catatan Terbaru</a>
             </div>
           </div>
+          <figure class="hero__fig">
+            <img src="hero.jpg" alt="Meja kerja pengamat internet: monitor berisi peta komunitas dan topik yang sedang tren, papan Internet Observer, buku antropologi digital, dan catatan lapangan terbuka" width="1376" height="768" />
+          </figure>
         </section>
 
         <section class="section" id="sekarang">

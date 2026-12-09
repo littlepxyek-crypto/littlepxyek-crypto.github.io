@@ -1,8 +1,10 @@
 <!doctype html>
-<html lang="id">
+<html lang="id" data-type="software">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="page-type" content="software" />
+    <meta name="site-kind" content="software" />
     <title>Eksperimen RESET dari HP · Hahaweek</title>
     <meta name="description" content="Mining RESET pakai AI agent cuma modal HP Android: status terkini, panduan Termux langkah demi langkah, dan catatan error." />
     <meta property="og:type" content="website" />
@@ -27,6 +29,7 @@
     <link rel="stylesheet" href="/lapangan.css" />
   </head>
   <body>
+    <a class="skip-link" href="#main">Lewati ke isi</a>
     <div class="page" id="top">
       <header class="site-head">
         <div class="site-head__top">
@@ -34,7 +37,8 @@
           <p class="site-head__tag">Catatan lapangan internet · @haha_week · Indonesia</p>
         </div>
         <nav class="site-nav" aria-label="Menu utama">
-          <ul>
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-list">Menu</button>
+          <ul id="site-nav-list">
             <li><a href="/">Beranda</a></li>
             <li><a href="/tentang/">Tentang</a></li>
             <li><a href="/eksperimen/" aria-current="page">Eksperimen</a></li>
@@ -45,7 +49,7 @@
         </nav>
       </header>
 
-      <main class="main">
+      <main class="main" id="main">
         <header class="x-hero">
           <p class="x-eyebrow">Eksperimen</p>
           <h1>Penambang modal HP</h1>

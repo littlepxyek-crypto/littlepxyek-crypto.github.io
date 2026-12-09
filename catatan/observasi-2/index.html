@@ -1,8 +1,10 @@
 <!doctype html>
-<html lang="id">
+<html lang="id" data-type="software">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="page-type" content="software" />
+    <meta name="site-kind" content="software" />
     <title>Dompet untuk mesin: catatan lapangan dari timeline X · Hahaweek</title>
     <meta name="description" content="Lobstar Wilde, Grok yang dibobol kode Morse, dan perlombaan dompet AI agent 2026. Narasinya dicek satu per satu ke sumber asli." />
     <meta property="og:type" content="article" />
@@ -28,6 +30,7 @@
     <link rel="stylesheet" href="/hark-charts.css" />
   </head>
   <body>
+    <a class="skip-link" href="#main">Lewati ke isi</a>
     <div class="page" id="top">
       <header class="site-head">
         <div class="site-head__top">
@@ -35,7 +38,8 @@
           <p class="site-head__tag">Catatan lapangan internet · @haha_week · Indonesia</p>
         </div>
         <nav class="site-nav" aria-label="Menu utama">
-          <ul>
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-list">Menu</button>
+          <ul id="site-nav-list">
             <li><a href="/">Beranda</a></li>
             <li><a href="/tentang/">Tentang</a></li>
             <li><a href="/eksperimen/">Eksperimen</a></li>
@@ -46,7 +50,7 @@
         </nav>
       </header>
 
-      <main class="main x-col">
+      <main class="main x-col" id="main">
         <section class="x-hero">
           <a class="x-back" href="/catatan/">← Semua catatan</a>
           <p class="x-hero__eyebrow">Catatan Observasi #2 · 25 Oktober 2026 · ±8 menit baca</p>
